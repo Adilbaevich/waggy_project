@@ -1,0 +1,6 @@
+venv/
+waggy-pet-shop-pro-website-template/
+.idea/
+media/
+__pycache__/
+.env
